@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-26",
+  "arenas": [
+    {
+      "id": "arena_maple",
+      "version": 1,
+      "rarity": "rare",
+      "price": 360,
+      "vi": "Võ Đường Lá Phong",
+      "en": "Autumn Sanctuary",
+      "desc_vi": "Nắng chiều vàng & lá phong rơi",
+      "desc_en": "Warm sunbeams & drifting maple leaves",
+      "size_bytes": 584534,
+      "files": [
+        "bg.gdshader",
+        "fx.gdshader",
+        "surface.jpg"
+      ]
+    },
+    {
+      "id": "arena_lotus",
+      "version": 1,
+      "rarity": "rare",
+      "price": 360,
+      "vi": "Đầm Sen Thủy Mặc",
+      "en": "Jade Lotus Pond",
+      "desc_vi": "Gợn sóng ngọc & cánh sen hồng",
+      "desc_en": "Jade water ripples & lotus petals",
+      "size_bytes": 216890,
+      "files": [
+        "bg.gdshader",
+        "fx.gdshader",
+        "surface.jpg"
+      ]
+    },
+    {
+      "id": "arena_kintsugi",
+      "version": 1,
+      "rarity": "rare",
+      "price": 360,
+      "vi": "Hắc Diện Kintsugi",
+      "en": "Obsidian Kintsugi",
+      "desc_vi": "Rãnh vàng Voronoi & ánh kim quét ngang",
+      "desc_en": "Liquid-gold Voronoi cracks & sheen",
+      "size_bytes": 1459323,
+      "files": [
+        "bg.gdshader",
+        "fx.gdshader",
+        "surface.jpg"
+      ]
+    },
+    {
+      "id": "arena_volcanic",
+      "version": 1,
+      "rarity": "epic",
+      "price": 1000,
+      "vi": "Lò Rèn Dung Nham",
+      "en": "Volcanic Forge",
+      "desc_vi": "Dung nham & lửa bùng viền vùng",
+      "desc_en": "Flowing magma & border fire eruption",
+      "size_bytes": 1596244,
+      "files": [
+        "bg.gdshader",
+        "fx_cell.gdshader",
+        "fx_edge.gdshader",
+        "surface.jpg",
+        "fire_burst.mp3",
+        "fire_win.mp3"
+      ]
+    },
+    {
+      "id": "arena_aurora",
+      "version": 1,
+      "rarity": "epic",
+      "price": 1000,
+      "vi": "Điện Thờ Cực Quang",
+      "en": "Aurora Sanctum",
+      "desc_vi": "Đóng băng liền mạch & vỡ bung cực quang",
+      "desc_en": "Seamless freeze & shatter into aurora",
+      "size_bytes": 468794,
+      "files": [
+        "bg.gdshader",
+        "fx.gdshader",
+        "surface.jpg",
+        "ice_freeze.mp3",
+        "ice_shatter.mp3"
+      ]
+    }
+  ]
+}
